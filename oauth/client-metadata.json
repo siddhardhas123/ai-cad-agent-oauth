@@ -1,0 +1,16 @@
+{
+  "client_id": "https://siddhardhas123.github.io/ai-cad-agent-oauth/oauth/client-metadata.json",
+  "client_name": "AI CAD Agent",
+  "client_uri": "https://siddhardhas123.github.io/ai-cad-agent-oauth/",
+  "redirect_uris": [
+    "http://127.0.0.1:8000/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
